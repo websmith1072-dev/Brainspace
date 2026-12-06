@@ -1,0 +1,363 @@
+
+/* General page settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #71797E; /* Steel Gray */
+}
+
+.totalbody {
+    width: 100%;
+    margin: auto;
+}
+
+/* Header */
+.tophold {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    background-color: #142B4A; /* Dark Blue */
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+    color: white;
+}
+
+.header {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header img {
+    width: 160%;
+    height: 140%;
+    object-fit: contain;
+    object-position: left;
+}
+
+/* Navigation */
+.button {
+    width: 100%;
+    min-height: 50px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px 5%;
+    border-top: 3px double #142B4A;
+    border-bottom: 3px double #142B4A;
+    background-color: #B5122B; /* Royal Red */
+}
+
+.button a {
+    margin: 0 20px;
+    color: #F7F4EF; /* Off-white */
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.button a:hover {
+    color: #D3D3D3; /* Light Gray */
+}
+
+/* Navigation for mobile */
+.buttonsm {
+    display: none;
+}
+
+/* MAIN CONTENT */
+.wrapper {
+    width: 100%;
+    background-color: #71797E;
+    font-family: Arial, sans-serif;
+    padding: 20px 5%;
+}
+
+.mainbody {
+    width: 100%;
+    min-height: 500px;
+    padding: 20px;
+}
+
+.advertisements {
+    background-color: #DDF3FA;
+    min-height: 150px;
+    padding: 20px;
+}
+
+/* First page layout */
+.staggered-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px 5%;
+}
+
+.staggered-box {
+    width: 65%;
+    min-height: 300px;
+    background-color: #DDF3FA;
+    padding: 25px;
+}
+
+.staggered-box:nth-child(1) {
+    align-self: flex-start;
+}
+
+.staggered-box:nth-child(2) {
+    align-self: flex-end;
+}
+
+/* Second page layout */
+.news-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 20px 5%;
+}
+
+/* What We're Doing box at the top */
+.activities-box {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 300px;
+    background-color: #DDF3FA;
+    color: #142B4A;
+    padding: 25px;
+    position: relative;
+}
+
+/* News boxes underneath */
+.news-left {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.news-box {
+    min-height: 260px;
+    background-color: #DDF3FA;
+    color: #142B4A;
+    padding: 25px;
+}
+
+/* Photo in What We're Doing box */
+.doing-photo {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Headings for content */
+h2 {
+    color: #B5122B;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #DDF3FA;
+    font-size: 22px;
+}
+
+/* Footer */
+.bodybottom {
+    width: 100%;
+    min-height: 350px;
+    background-color: #142B4A;
+    color: white;
+    padding: 20px 5%;
+}
+
+.footer-subtext {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px double #DDF3FA;
+    border-bottom: 3px double #DDF3FA;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 25px 0;
+}
+
+.footer-contact {
+    padding: 15px;
+}
+
+.footer-rights {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.footer-menu {
+    padding: 15px;
+}
+
+/* About Us page */
+.worker-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 20px 5%;
+}
+
+.worker-box {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    min-height: 280px;
+    padding: 25px;
+    background-color: #B7C9D3; /* Light Blue-Gray */
+    color: #142B4A;
+}
+
+.worker-photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.worker-info {
+    flex: 1;
+}
+
+.worker-info h3 {
+    color: #B5122B;
+    margin-top: 0;
+}
+
+.worker-info p {
+    color: #142B4A;
+}
+
+/* About Us footer link */
+.footer-menu a {
+    color: #DDF3FA;
+    text-decoration: none;
+}
+
+.footer-menu a:hover {
+    color: #B5122B;
+}
+
+/* Tablet adjustments */
+@media screen and (max-width: 1024px) {
+    .staggered-box {
+        width: 75%;
+    }
+
+    .news-layout {
+        gap: 20px;
+    }
+
+    .news-box {
+        min-height: 250px;
+    }
+
+    .activities-box {
+        min-height: 280px;
+    }
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 600px) {
+
+    .tophold {
+        height: 160px;
+        clip-path: none;
+    }
+
+    .header {
+        height: 160px;
+    }
+
+    .header img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    .button {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 12px 5px;
+    }
+
+    .button a {
+        margin: 5px 15px;
+        font-size: 15px;
+    }
+
+    .wrapper {
+        padding: 10px;
+    }
+
+    .staggered-layout {
+        padding: 10px;
+    }
+
+    .staggered-box {
+        width: 100%;
+        min-height: 220px;
+    }
+
+    .news-layout {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .activities-box {
+        grid-column: 1;
+        min-height: 280px;
+    }
+
+    .news-left {
+        grid-column: 1;
+        grid-template-columns: 1fr;
+    }
+
+    .news-box {
+        min-height: 220px;
+    }
+
+    .doing-photo {
+        width: 120px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-rights {
+        margin-top: 40px;
+    }
+
+    .worker-layout {
+        padding: 10px;
+    }
+
+    .worker-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .worker-photo {
+        width: 180px;
+        height: 180px;
+    }
+}
